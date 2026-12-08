@@ -1,0 +1,108 @@
+{
+  "Sea Cruise || Frankie Ford": [
+    {
+      "category": "masculine",
+      "word": "man",
+      "count": 1
+    }
+  ],
+  "Big Love || Fleetwood Mac": [],
+  "Baby I'm Yours || Shai": [
+    {
+      "category": "feminine",
+      "word": "girl",
+      "count": 4
+    }
+  ],
+  "Mr. Bojangles || Nitty Gritty Dirt Band": [
+    {
+      "category": "masculine",
+      "word": "his",
+      "count": 9
+    },
+    {
+      "category": "masculine",
+      "word": "him",
+      "count": 3
+    },
+    {
+      "category": "masculine",
+      "word": "man",
+      "count": 1
+    },
+    {
+      "category": "masculine",
+      "word": "he",
+      "count": 20
+    }
+  ],
+  "Stay || Eternal": [
+    {
+      "category": "masculine",
+      "word": "boy",
+      "count": 1
+    }
+  ],
+  "Vegas || Doja Cat": [
+    {
+      "category": "feminine",
+      "word": "ho",
+      "count": 1
+    },
+    {
+      "category": "feminine",
+      "word": "bitch",
+      "count": 1
+    },
+    {
+      "category": "masculine",
+      "word": "he",
+      "count": 1
+    },
+    {
+      "category": "masculine",
+      "word": "man",
+      "count": 8
+    },
+    {
+      "category": "masculine",
+      "word": "brothers",
+      "count": 1
+    }
+  ],
+  "Yes! || Chad Brock": [
+    {
+      "category": "feminine",
+      "word": "her",
+      "count": 4
+    },
+    {
+      "category": "feminine",
+      "word": "she",
+      "count": 18
+    },
+    {
+      "category": "feminine",
+      "word": "she's",
+      "count": 1
+    },
+    {
+      "category": "masculine",
+      "word": "man",
+      "count": 1
+    }
+  ],
+  "Carrie Ann || Hollies": [
+    {
+      "category": "feminine",
+      "word": "woman",
+      "count": 4
+    },
+    {
+      "category": "masculine",
+      "word": "boys",
+      "count": 1
+    }
+  ],
+  "I Didn't Mean To Turn You On || Robert Palmer": []
+}
